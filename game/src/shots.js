@@ -101,7 +101,7 @@ export function applyShot(world, name) {
 
     // Ring of drifters closing in.
     for (let i = 0; i < 12; i++) {
-      placeShard(world, 'drifter', (i / 12) * TAU + rand(-0.05, 0.05), 330 + rand(-12, 12));
+      placeShard(world, 'drifter', (i / 12) * TAU + 0.3 + rand(-0.05, 0.05), 330 + rand(-12, 12));
     }
     placeShard(world, 'bulwark', 1.1, 300);
     placeShard(world, 'bulwark', 4.2, 315);
