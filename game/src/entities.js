@@ -2,7 +2,7 @@
 // the core (ang, dist); shardXY converts to the cartesian playfield. All movement
 // integrates in updateShard. Randomness goes through random.js for determinism.
 
-import { FIELD, CORE } from './config.js';
+import { FIELD, CORE, SHARD } from './config.js';
 import { rand, randi } from './random.js';
 
 /**
